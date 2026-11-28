@@ -252,6 +252,11 @@ footer a {
     padding: 0;
 }
 
+.map {
+    position: relative;
+    display: inline-block;
+}
+
 .map-form {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -269,7 +274,7 @@ footer a {
 .map iframe {
     width: 500px;
     height: 340px;
-    display: block;
+    display: flex;
 }
 
 .form-row {

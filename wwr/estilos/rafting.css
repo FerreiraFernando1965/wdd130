@@ -7,15 +7,11 @@
 :root {
     --cor-texto: #070202;
     --cor-primaria: #77a677;
-    /* verde-floresta */
     --cor-secundaria: #f4a261;
-    /* bege médio */
     --cor-destaque1: #4eb349;
-    /* azul-escuro acinzentado */
     --cor-destaque2: #e9e20a;
     --cor-destaque3: #68a9ea;
     --cor-fundo: #edf1f4;
-    /* amarelo-claro dourado */
     --fonte-titulo: "Times New Roman", "Georgia", serif;
     --fonte-body: Arial, Helvetica, sans-serif;
 }
@@ -109,7 +105,7 @@ nav a {
     color: var(--cor-texto);
     top: 5px;
     text-align: center;
-    font-size: 4rem;
+    font-size: 2rem;
     margin-top: 5px;
     left: 40px;
 
@@ -179,7 +175,8 @@ nav a {
     font-size: 3rem;
 }
 
-.adventure-gallery {
+.adventure-gallery,
+.equipe {
     display: flex;
     justify-content: space-between;
     gap: 12px;
@@ -237,4 +234,117 @@ footer p {
 
 footer a {
     text-decoration: none;
+}
+
+/* página contato */
+.place {
+    text-align: center;
+    background-color: var(--cor-destaque3);
+    width: 100%;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+.place p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--cor-texto);
+    margin: 4px 0;
+    padding: 0;
+}
+
+.map-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: stretch;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: var(--cor-primaria);
+}
+
+.map iframe {
+    width: 1fr;
+    height: 340px;
+    display: block;
+}
+
+.form-row {
+
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    align-items: center;
+    gap: 1px;
+    margin-bottom: 12px;
+
+}
+
+.form-row label,
+.label-titulo {
+    font-weight: bold;
+    color: var(--cor-texto);
+    font-size: 1rem;
+}
+
+.radio-group label {
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.checkbox-row {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    justify-content: center;
+}
+
+.form button {
+    font-size: 1rem;
+    background-color: blue;
+    justify-content: center;
+
+}
+
+.equipe {
+    background-color: var(--cor-secundaria);
+    max-width: auto;
+    margin: 20px auto;
+    padding: 24px;
+    text-align: center;
+    border-radius: 5px;
+
+}
+
+.equipe h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.equipe-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: center;
+}
+
+.equipe-gallery figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 10px;
+}
+
+.equipe-gallery img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 4px solid var(--cor-destaque1);
+}
+
+.equipe-gallery figcaption {
+    font-weight: bold;
+    font-size: 1rem;
 }

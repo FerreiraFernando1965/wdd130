@@ -30,8 +30,7 @@ footer {
     margin: 0 auto;
 }
 
-h1,
-h2 {
+h1 {
     font-family: var(--fonte-titulo);
 
 }
@@ -263,8 +262,12 @@ footer a {
     background-color: var(--cor-primaria);
 }
 
+.mapa-google {
+    border: 0;
+}
+
 .map iframe {
-    width: 1fr;
+    width: 500px;
     height: 340px;
     display: block;
 }
@@ -308,7 +311,7 @@ footer a {
 
 .equipe {
     background-color: var(--cor-secundaria);
-    max-width: auto;
+    max-width: 100%;
     margin: 20px auto;
     padding: 24px;
     text-align: center;

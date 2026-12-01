@@ -174,8 +174,7 @@ nav a {
     font-size: 3rem;
 }
 
-.adventure-gallery,
-.equipe {
+.adventure-gallery {
     display: flex;
     justify-content: space-between;
     gap: 12px;
@@ -253,28 +252,24 @@ footer a {
 }
 
 .map {
-    position: relative;
-    display: inline-block;
+    width: 100%;
 }
 
 .map-form {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    align-items: stretch;
+    gap: 32px;
+    align-items: start;
     margin: 20px auto;
-    padding: 20px;
+    padding: 24px;
     background-color: var(--cor-primaria);
 }
 
 .mapa-google {
+    width: 100%;
+    height: 360px;
     border: 0;
-}
-
-.map iframe {
-    width: 500px;
-    height: 340px;
-    display: flex;
+    display: block;
 }
 
 .form-row {
@@ -282,9 +277,17 @@ footer a {
     display: grid;
     grid-template-columns: 130px 1fr;
     align-items: center;
-    gap: 1px;
-    margin-bottom: 12px;
+    gap: 12px;
+}
 
+.map form h2 {
+    margin-bottom: 12px;
+}
+
+.map-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 .form-row label,
@@ -292,6 +295,7 @@ footer a {
     font-weight: bold;
     color: var(--cor-texto);
     font-size: 1rem;
+    padding: 0;
 }
 
 .radio-group label {
@@ -315,6 +319,7 @@ footer a {
 }
 
 .equipe {
+    display: block;
     background-color: var(--cor-secundaria);
     max-width: 100%;
     margin: 20px auto;
@@ -349,7 +354,8 @@ footer a {
     height: 150px;
     object-fit: cover;
     border-radius: 10px;
-    margin: 4px solid var(--cor-destaque1);
+    border-left: 4px solid var(--cor-destaque1);
+    margin-bottom: 8px;
 }
 
 .equipe-gallery figcaption {

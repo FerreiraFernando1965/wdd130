@@ -14,6 +14,7 @@
     --cor-destaque4: #0a36e5;
     --cor-destaque5: #e55a0a;
     --cor-fundo: #edf1f4;
+    --cor-escura: #304930;
     --fonte-titulo: "Times New Roman", "Georgia", serif;
     --fonte-body: Arial, Helvetica, sans-serif;
 }
@@ -453,18 +454,7 @@ footer a {
 .btn-contato:hover {
     transform: translateY(-6px) scale(1.02);
     background-color: var(--cor-destaque5);
-    border-color: var(--cor-secundaria);
-    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
-}
 
-.btn-logo-passeios img,
-.btn-contato img {
-    transition: transform 0.25s ease;
-}
-
-.btn-logo-passeios:hover img,
-.btn-contato:hover img {
-    transform: scale(1.04);
 }
 
 /* PÁGINA PASSEIOS (passeios.html) */
@@ -474,7 +464,7 @@ footer a {
     padding: 24px;
     background-color: var(--cor-secundaria);
     border: 2px solid var(--cor-primaria);
-    border-radius: 14px;
+    border-radius: 24px;
 }
 
 .passeios-cabecalho {
@@ -494,13 +484,13 @@ footer a {
     margin: 0;
     padding: 0;
     line-height: 1.55;
-    font-size: 1.08rem;
+    font-size: 1.5rem;
 }
 
 .passeios-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
+    gap: 34px;
 }
 
 .passeio-card {
@@ -512,7 +502,7 @@ footer a {
     margin: 0;
     padding: 0;
     border: 1px solid var(--cor-primaria);
-    box-shadow: 0 6px 16px rgba(15, 44, 62, 0.1);
+
 }
 
 .passeio-card img {
@@ -531,10 +521,10 @@ footer a {
 
 .badge-nivel {
     align-self: flex-start;
-    font-size: 0.85rem;
+    font-size: .85rem;
     font-weight: bold;
     padding: 4px 10px;
-    border-radius: 999px;
+    border-radius: 10px;
     margin-bottom: 10px;
     color: var(--cor-texto);
 }
@@ -562,7 +552,7 @@ footer a {
     margin: 0 0 16px 0;
     padding: 0;
     line-height: 1.55;
-    font-size: 0.98rem;
+    font-size: 1.3rem;
 }
 
 .passeio-detalhes {
@@ -572,7 +562,7 @@ footer a {
     border-top: 1px solid var(--cor-primaria);
     display: grid;
     gap: 6px;
-    font-size: 0.92rem;
+    font-size: 1.3rem;
 }
 
 /* TABELA DE PASSEIOS */
@@ -587,7 +577,7 @@ footer a {
 .tabela-passeios-secao h2 {
     font-family: var(--fonte-titulo);
     font-size: 2.3rem;
-    color: var(--cor-escura);
+    color: var(--cor-texto);
     text-align: center;
     margin-bottom: 6px;
 }
@@ -606,7 +596,7 @@ footer a {
 }
 
 .tabela-passeios thead {
-    background-color: var(--cor-escura);
+    background-color: var(--cor-fundo);
     color: var(--cor-texto);
 }
 
@@ -618,6 +608,7 @@ footer a {
 
 .tabela-passeios tbody tr:nth-child(even) {
     background-color: var(--cor-fundo);
+
 }
 
 .tabela-passeios tbody tr:hover {
@@ -629,7 +620,7 @@ footer a {
     max-width: 1200px;
     margin: 28px auto 36px auto;
     padding: 28px 32px;
-    background-color: var(--cor-escura);
+    background-color: var(--cor-fundo);
     color: var(--cor-texto-claro);
     border-radius: 14px;
 
@@ -645,7 +636,7 @@ footer a {
 .cta-passeios-texto h2 {
     font-family: var(--fonte-titulo);
     font-size: 3rem;
-    color: var(--cor-destaque1);
+    color: var(--cor-destaque5);
     margin-bottom: 8px;
 }
 

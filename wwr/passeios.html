@@ -6,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Fernando Luis Ferreira">
     <meta name="description"
-      content="Página contato.html  do Site Alegria Molhada, parte complementar da atividade da Semana 05.">
-    <title>Fale conosco - Alegria Molhada</title>
+      content="Página passeios.html do Site Alegria Molhada, traz informações sobre os passeios e programas.">
+    <title>Passeios e Programas - Alegria Molhada</title>
     <link rel="stylesheet" href="estilos/rafting.css">
 </head>
 
@@ -23,17 +23,162 @@
             </ul>
         </nav>
     </header>
+
     <main>
         <div class="hero">
             <img src="imagens/rafting3.webp"
-              alt="remadores descendo uma corredeira em seus botes infláveis">
+              alt="Remadores descendo uma corredeira em seus botes infláveis">
             <h1>Rafting Alegria Molhada</h1>
         </div>
 
+        <section class="passeios-vitrine" aria-labelledby="titulo-passeios">
+            <div class="passeios-cabecalho">
+                <h2 id="titulo-passeios">Passeios e Expedições</h2>
+                <p>
+                    Escolha o nível de adrenalina ideal para o seu grupo. Todas as descidas contam
+                    com guias certificados, colete salva-vidas, capacete e briefing de segurança.
+                </p>
+            </div>
 
+            <div class="passeios-grid">
+                <article class="passeio-card">
+                    <img src="imagens/rafting9.webp"
+                      alt="Família remando tranquilamente em águas calmas">
+                    <div class="passeio-conteudo">
+                        <span class="badge-nivel nivel-leve">Nível Leve • Classe I–II</span>
+                        <h3>Trilha das Águas Mansas</h3>
+                        <p>
+                            Ideal para iniciantes, crianças a partir de 7 anos e famílias que buscam
+                            contato próximo com a natureza sem abrir mão da diversão. Trecho com
+                            pequenas ondas, trechos contemplativos e parada para banho em piscina
+                            natural.
+                        </p>
+                        <ul class="passeio-detalhes">
+                            <li><strong>Duração:</strong> ~2 horas na água</li>
+                            <li><strong>Distância:</strong> 6 km</li>
+                            <li><strong>Inclui:</strong> Equipamento completo + lanche de trilha
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="passeio-card">
+                    <img src="imagens/rafting8.webp"
+                      alt="Equipe enfrentando corredeira com respingos d'água">
+                    <div class="passeio-conteudo">
+                        <span class="badge-nivel nivel-moderado">Nível Moderado • Classe III</span>
+                        <h3>Rota da Corredeira Dourada</h3>
+                        <p>
+                            O clássico do Alegria Molhada! Sequência dinâmica de corredeiras com
+                            desníveis, manobras em equipe e momentos de pura adrenalina. Exige
+                            coordenação entre os remadores e entrega o equilíbrio perfeito entre
+                            emoção e segurança.
+                        </p>
+                        <ul class="passeio-detalhes">
+                            <li><strong>Duração:</strong> ~3 horas na água</li>
+                            <li><strong>Distância:</strong> 11 km</li>
+                            <li><strong>Inclui:</strong> Equipamento completo + fotos em alta
+                                resolução</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="passeio-card">
+                    <img src="imagens/rafting6.webp"
+                      alt="Bote inflável descendo queda d'água intensa em corredeira forte">
+                    <div class="passeio-conteudo">
+                        <span class="badge-nivel nivel-extremo">Nível Avançado • Classe IV+</span>
+                        <h3>Desafio do Cânion Selvagem</h3>
+                        <p>
+                            Projetado para aventureiros experientes e grupos em busca de emoções
+                            fortes. Quedas técnicas, passagem por paredões rochosos e manobras
+                            rápidas exigem preparo físico e atenção constante às instruções do guia.
+                        </p>
+                        <ul class="passeio-detalhes">
+                            <li><strong>Duração:</strong> ~4 horas na água</li>
+                            <li><strong>Distância:</strong> 16 km</li>
+                            <li><strong>Inclui:</strong> Equipamento pro + almoço regional +
+                                registro em vídeo</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="tabela-passeios-secao" aria-labelledby="titulo-tabela">
+            <h2 id="titulo-tabela">Comparativo de Passeios Disponíveis</h2>
+            <p class="tabela-subtitulo">
+                Consulte os detalhes técnicos e valores por pessoa para planejar a sua saída.
+            </p>
+
+            <div class="tabela-responsiva">
+                <table class="tabela-passeios">
+                    <thead>
+                        <tr>
+                            <th scope="col">Passeio</th>
+                            <th scope="col">Classe / Nível</th>
+                            <th scope="col">Idade Mínima</th>
+                            <th scope="col">Duração Total</th>
+                            <th scope="col">Distância</th>
+                            <th scope="col">Valor por Pessoa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Trilha das Águas Mansas</th>
+                            <td>Classe I–II (Leve)</td>
+                            <td>7 anos</td>
+                            <td>3h (2h no rio)</td>
+                            <td>6 km</td>
+                            <td>R$ 145,00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Rota da Corredeira Dourada</th>
+                            <td>Classe III (Moderado)</td>
+                            <td>12 anos</td>
+                            <td>4h (3h no rio)</td>
+                            <td>11 km</td>
+                            <td>R$ 210,00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Desafio do Cânion Selvagem</th>
+                            <td>Classe IV+ (Avançado)</td>
+                            <td>16 anos</td>
+                            <td>5h30 (4h no rio)</td>
+                            <td>16 km</td>
+                            <td>R$ 320,00</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Expedição Nascer do Sol</th>
+                            <td>Classe II–III (Moderado)</td>
+                            <td>10 anos</td>
+                            <td>3h30 (2h30 no rio)</td>
+                            <td>9 km</td>
+                            <td>R$ 235,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="cta-passeios-banner" aria-labelledby="titulo-cta-passeios">
+            <div class="cta-passeios-grid">
+                <div class="cta-passeios-texto">
+                    <h2 id="titulo-cta-passeios">Pronto para cair na água?</h2>
+                    <p>
+                        Garanta sua vaga, tire dúvidas sobre datas ou monte um pacote especial
+                        para aniversários, excursões e eventos corporativos. Fale diretamente com a
+                        nossa equipe!
+                    </p>
+                </div>
+                <div class="cta-passeios-acao">
+                    <a href="contato.html" class="btn-cta-contato">Fale Conosco e Reserve</a>
+                </div>
+            </div>
+        </section>
     </main>
-    <footer>
 
+    <footer>
         <p>&copy; 2026 🚀 Rafting Alegria Molhada - Fernando Luis Ferreira - São Paulo - Brasil 🚀
         </p>
 
@@ -49,7 +194,6 @@
             </a>
         </nav>
     </footer>
-
 </body>
 
 </html>
